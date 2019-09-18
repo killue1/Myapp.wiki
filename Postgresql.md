@@ -1,3 +1,5 @@
+How to backup and import data from another table.
+
 操作表之前备份表是一个好习惯
 CREATE TABLE tablename_timestamp AS SELECT * FROM tablename
 
