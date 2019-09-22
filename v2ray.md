@@ -18,7 +18,16 @@ blog
 * nginx 配置自动生成页面
 * https://nginxconfig.io/    
 
+---
+sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/tracyone/v2ray.fun/master/install.sh)"
+这个有点坑，因为V2Ray需要root权限来执行，但是sudo没有v2ray安装目录的执行路径，因此要添加一下。
+输入：
+sudo vi /etc/sudoers
+找到
+Defaults secure_path = /sbin:/bin:/usr/sbin:/usr/bin这一行，按i进入编辑模式，把这行修改为：
+Defaults secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/usr/local/bin，按esc推出编辑模式，然后输入:wq!保存退出。
 
+---
 curl -O https://raw.githubusercontent.com/atrandys/v2ray-ws-tls/master/v2ray_ws_tls.sh && chmod +x v2ray_ws_tls.sh && ./v2ray_ws_tls.sh
 
 安装BBR加速，指向下面命令
