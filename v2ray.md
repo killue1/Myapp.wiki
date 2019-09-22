@@ -7,6 +7,9 @@
 * http://www.xuxiaobo.com/?p=5509
 http://csuncle.com/2019/06/05/v2ray%E5%9F%BA%E4%BA%8Ecaddy%E7%9A%84VMESS-WS-TLS-Website-CDN%E8%B1%AA%E5%8D%8E%E9%85%8D%E7%BD%AE/
 
+GCP环境（谷歌VPS）
+http://www.alaya.moe/472  
+blog
 * https://233v2.com/post/5/
 
 * 安装LNMP脚本
