@@ -1,1 +1,2 @@
-Welcome to the My wiki!
+This wiki provide my learning routing.
+It reveal the path of truth.
