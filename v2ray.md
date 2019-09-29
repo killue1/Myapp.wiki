@@ -39,3 +39,6 @@ cd /usr/src && wget -N --no-check-certificate "https://raw.githubusercontent.com
 
 cd /usr/src && ./tcp.sh
 在弹出安装界面,输入5,然后回车，使用BBR魔改版加速，等待安装完成提示bbr启动成功即可。
+
+自动生成证书
+https://github.com/Neilpang/acme.sh/wiki/%E8%AF%B4%E6%98%8E
