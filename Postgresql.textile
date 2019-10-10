@@ -19,3 +19,20 @@ border  0（没有边框）、1（内部分隔线）和 2（表格边框）有co
 ---
 
 导入csv等文件必须确保文件格式为UTF8，否则会出错
+---
+
+PG的upsert功能
+INSERT INTO table_name(column_list) VALUES(value_list)
+ON CONFLICT target action;
+
+e.g
+INSERT INTO customers (name, email)
+VALUES
+   (
+      'Microsoft',
+      'hotline@microsoft.com'
+   ) 
+ON CONFLICT (name) 
+DO
+      UPDATE
+     SET email = EXCLUDED.email || ';' || customers.email;
