@@ -1,7 +1,12 @@
+find . -type f -exec grep -l -- "$search" {} \;  #This command is slower than it needs to be
+find . -type f -exec grep -l -- "$search" {} +      #The trailing '+' character instructs find to call grep with as many file names as possible
+find . -type f | xargs grep -l -- "$search"         #Traditional Unix has a helper program called xargs for the same purpose:
+find . -type f -print0 | xargs -0 grep -l -- "$search"  #The -print0 / -0 options ensure that any file name can be processed, even one containing blanks, TAB characters, or newlines.
+
+
+--
 BASH TIPS
 https://man.linuxde.net/
-
-
 http://sed.sourceforge.net/sed1line.txt
 
 # 在每一行后面增加一空行
