@@ -62,4 +62,4 @@ COPY persons(first_name,last_name,email) TO 'C:\tmp\persons_partial_db.csv' DELI
 也可以条件选择相关数据copy selected data to csv，可以用内部copy命令，例子：
 \copy (SELECT * FROM persons) to 'C:\tmp\persons_client.csv' with csv
 
-8.pg输出列太长的会自动换行，可以用\x，竖过来显示条目。彻底解决要权限改pager环境参数ls，临时方法可以\pset columns 20000  这样有两万列，就不必担心了。
+8.pg输出列太长的会自动换行，可以用\x，竖过来显示条目。
