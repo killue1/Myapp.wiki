@@ -12,7 +12,7 @@ INSERT INTO 目标表 (字段1, 字段2, ...) SELECT 字段1, 字段2, ... FROM 
 
 2.psql语句返回值意义
 如果psql正常完成，它会向 shell 返回 0。如果它自身发生一个致命错误（例如内存用完、找不到文件），它会返回 1。如果到服务器的连接出问题并且事务不是交互式的，它会返回2。如果在脚本中发生错误，它会返回 3 并且变量ON_ERROR_STOP会被设置。
----------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 3.输出信息格式设置，能否设置和PG版本有关
 \pset [ option [ value ] ]
@@ -61,3 +61,5 @@ COPY persons TO '/tmp/persons.csv' WITH DELIMITER ',' NULL AS '' ;
 COPY persons(first_name,last_name,email) TO 'C:\tmp\persons_partial_db.csv' DELIMITER ',' CSV HEADER;
 也可以条件选择相关数据copy selected data to csv，可以用内部copy命令，例子：
 \copy (SELECT * FROM persons) to 'C:\tmp\persons_client.csv' with csv
+
+8.pg输出列太长的会自动换行，可以用\x，竖过来显示条目。彻底解决要权限改pager环境参数ls，临时方法可以\pset columns 20000  这样有两万列，就不必担心了。
